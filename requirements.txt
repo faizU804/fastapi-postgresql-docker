@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic[email]>=2,<3
+sqlalchemy
+psycopg[binary]
+python-dotenv

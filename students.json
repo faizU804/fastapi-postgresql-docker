@@ -1,0 +1,58 @@
+{
+    "S001": {
+        "name": "Ayesha Khan",
+        "age": 21,
+        "course": "Python",
+        "marks": 465,
+        "email": "ayesha@example.com"
+    },
+    "S002": {
+        "name": "Hamza Ali",
+        "age": 22,
+        "course": "FastAPI",
+        "marks": 420,
+        "email": "hamza@example.com"
+    },
+    "S003": {
+        "name": "Sara Ahmed",
+        "age": 20,
+        "course": "Python",
+        "marks": 385,
+        "email": "sara@example.com"
+    },
+    "S004": {
+        "name": "Usman Raza",
+        "age": 23,
+        "course": "Machine Learning",
+        "marks": 340,
+        "email": "usman@example.com"
+    },
+    "S005": {
+        "name": "Maham Noor",
+        "age": 21,
+        "course": "FastAPI",
+        "marks": 455,
+        "email": "maham@example.com"
+    },
+    "S006": {
+        "name": "Bilal Shah",
+        "age": 24,
+        "course": "Web Development",
+        "marks": 310,
+        "email": "bilal@example.com"
+    },
+    "S007": {
+        "name": "Hira Malik",
+        "age": 22,
+        "course": "Python",
+        "marks": 440,
+        "email": "hira@example.com"
+    },
+    "S008": {
+        "name": "Daniyal Iqbal",
+        "age": 20,
+        "course": "Machine Learning",
+        "marks": 275,
+        "email": "daniyal@example.com"
+    }
+}
